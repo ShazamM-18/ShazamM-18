@@ -54,7 +54,15 @@ Projeto de aplicação para controle de atendimentos e rotinas de suporte. Um ex
 
 Demonstração de interface web relacionada a um projeto educacional, com foco na apresentação de funcionalidades e na experiência de uso.
 
-> Outros projetos e estudos serão documentados e adicionados ao portfólio conforme estiverem prontos para apresentação pública.
+## 🛠️ Projetos em desenvolvimento
+
+### Relatório de Caixa
+
+Aplicativo Windows em C# e .NET para consultar vendas e movimentações do PDV no SQL Server. Reúne a conferência de abertura e fechamento por caixa, com exportação em CSV e PDF e impressão do resumo.
+
+### Registro de Atendimentos
+
+Sistema web para registrar atendimentos de suporte e organizar clientes, solicitantes e módulos. Usa Angular, ASP.NET Core e SQL Server, com fila de registros offline para sincronizar os atendimentos quando a conexão volta.
 
 ## 🎯 Áreas de interesse
 
