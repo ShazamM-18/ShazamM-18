@@ -58,7 +58,11 @@ Demonstração de interface web relacionada a um projeto educacional, com foco n
 
 ### Relatório de Caixa
 
-Aplicativo Windows em C# e .NET para consultar vendas e movimentações do PDV no SQL Server. Reúne a conferência de abertura e fechamento por caixa, com exportação em CSV e PDF e impressão do resumo.
+Aplicativo Windows em C# e .NET para consultar vendas e movimentações do PDV no SQL Server. O dashboard inicial mostra os totais por forma de pagamento, as entradas, as saídas e o saldo dos movimentos no período.
+
+O menu lateral dá acesso aos relatórios por dia, caixa e operador e ao demonstrativo de abertura e fechamento. O aplicativo exporta relatórios em CSV, gera o demonstrativo em PDF e imprime um resumo do fechamento.
+
+[Baixar a versão mais recente para Windows x64 (sem login)](https://github.com/ShazamM-18/relatorio-caixa-downloads/releases/latest/download/RelatorioCaixa-Windows-x64.zip)
 
 ### Registro de Atendimentos
 
