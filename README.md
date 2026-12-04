@@ -64,6 +64,10 @@ O menu lateral dá acesso aos relatórios por dia, caixa e operador e ao demonst
 
 [Baixar a versão mais recente para Windows x64 (sem login)](https://github.com/ShazamM-18/relatorio-caixa-downloads/releases/latest/download/RelatorioCaixa-Windows-x64.zip)
 
+![Dashboard do Relatório de Caixa com menu lateral, indicadores e formas de pagamento](assets/relatorio-caixa-dashboard.png)
+
+*Dados fictícios para demonstração.*
+
 ### Registro de Atendimentos
 
 Sistema web para registrar atendimentos de suporte e organizar clientes, solicitantes e módulos. Usa Angular, ASP.NET Core e SQL Server, com fila de registros offline para sincronizar os atendimentos quando a conexão volta.
